@@ -46,5 +46,5 @@
 
 ### 👥 Contributing
 - [How to Contribute](https://github.com/thedzy/macos_app_updater/wiki/contributing)
-- [Code Style Guide](#code-style-guide)
+- [Code Style Guide](https://github.com/thedzy/macos_app_updater/wiki/style)
 - [Reporting Issues](https://github.com/thedzy/macos_app_updater/wiki/reporting)
