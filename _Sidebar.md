@@ -20,10 +20,10 @@
 - [Running Installed Applications](https://github.com/thedzy/macos_app_updater/wiki/Running-Installed-Applications)
 
 ### 📦 Install Type Options
-- [Options](https://github.com/thedzy/macos_app_updater/wiki/Install-Type-Options)
-- [Supported Package Types](https://github.com/thedzy/macos_app_updater/wiki/Install-Type-Options)
-- [Automatic Package Detection](https://github.com/thedzy/macos_app_updater/wiki/Install-Type-Options)
-- [Package Installation Logic](https://github.com/thedzy/macos_app_updater/wiki/Install-Type-Options)
+---
+- [Options](https://github.com/thedzy/macos_app_updater/wiki/Install-Type-Options#-type---type-type)
+- [Supported Package Types](https://github.com/thedzy/macos_app_updater/wiki/Install-Type-Options#-supported-package-typess)
+- [Automatic Package Detection](https://github.com/thedzy/macos_app_updater/wiki/Install-Type-Options#%EF%B8%8F-automatic-package-detection)
 
 ## 🗺️ Install Destinations Options
 ---
