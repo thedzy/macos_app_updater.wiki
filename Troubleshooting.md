@@ -1,4 +1,4 @@
-# 🐞Common Errors
+## 🐞Common Errors
 1. My download is no being detected as DMG (or pkg, etc)
 - For some downloads there is no file extension and magic number somtimes overlaps file types
 - Consider using the option to specify the file type
@@ -7,7 +7,7 @@
 - Example `curl/7.79.1` can act different than `Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)` and visa-versa 
 
 
-# 🐞 Debugging Tips
+## 🐞 Debugging Tips
 
 Debugging is an essential part of ensuring `macos_app_updater` works as expected. This guide will help you understand how to leverage the built-in debugging options for troubleshooting and diagnosing issues.
 
@@ -32,6 +32,6 @@ install_from_web.py --debug --url "https://example.com/app.dmg"
 install_from_web.py --debug --log /tmp/app_install.log --url "https://example.com/app.dmg"
 ```
 
-# 💬 FAQs
+## 💬 FAQs
 - 
 
