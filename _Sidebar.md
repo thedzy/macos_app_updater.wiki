@@ -10,9 +10,9 @@
 
 ### 💡 Use Cases
 ---
-- [Deploying](https://github.com/thedzy/macos_app_updater/wiki/Use-Case)
-- [Updating](https://github.com/thedzy/macos_app_updater/wiki/Use-Case)
-- [Watcher](https://github.com/thedzy/macos_app_updater/wiki/Use-Case)
+- [Deploying](https://github.com/thedzy/macos_app_updater/wiki/Use-Case#-deploying)
+- [Updating](https://github.com/thedzy/macos_app_updater/wiki/Use-Case#-updating)
+- [Watcher](https://github.com/thedzy/macos_app_updater/wiki/Use-Case#-watching-for-changes)
 
 ### 🏗️ Building
 ---
