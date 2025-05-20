@@ -29,11 +29,8 @@
 - [Handling Complex Versions (Alpha/Beta/RC)](https://github.com/thedzy/macos_app_updater/wiki/Handling-Complex-Versions)
 - [Manual Version Control](https://github.com/thedzy/macos_app_updater/wiki/Manual-Version-Control)
 
-### 📈 Advanced Configuration
-- [Custom User-Agent Strings](https://github.com/thedzy/macos_app_updater/wiki/Custom-User-Agent-Strings)
-- [Custom SSL Certificate Handling](https://github.com/thedzy/macos_app_updater/wiki/Custom-SSL-Certificate-Handling)
-- [Advanced Logging Options](https://github.com/thedzy/macos_app_updater/wiki/Advanced-Logging-Options)
-- [Custom Download Handlers (Regex/Code)](https://github.com/thedzy/macos_app_updater/wiki/Custom-Download-Handlers)
+### 📈 Advanced Options
+- [Custom User-Agent Strings](https://github.com/thedzy/macos_app_updater/wiki/AdvancedOptions)
 
 ### 💡 Troubleshooting
 - [Common Errors and Solutions](https://github.com/thedzy/macos_app_updater/wiki/Troubleshooting#Common-errors)
