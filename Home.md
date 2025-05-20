@@ -55,14 +55,6 @@ Welcome to the macos_app_updater Wiki. This documentation is here to help you un
 
 ---
 
-## 🚀 Getting Started
-
-### Introduction
-`install_from_web.py` is a powerful and versatile tool designed to simplify the download, installation, and management of macOS applications directly from the web. It supports a wide range of package types and offers automatic version detection and installation logic, making it an ideal tool for system administrators, MDM environments, or power users.
-
-### Installation
-To begin using `install_from_web.py`, ensure you have Python 3 installed on your macOS system. The script is portable and does not require any external dependencies.
-
 1. Clone the repository:
    ```bash
    git clone https://github.com/yourusername/macos_app_updater.git
