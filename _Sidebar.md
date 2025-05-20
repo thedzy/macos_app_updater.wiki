@@ -38,13 +38,13 @@
 - [Automatic Package Detection](https://github.com/thedzy/macos_app_updater/wiki/Install-Type-Options#%EF%B8%8F-automatic-package-detection)
 
 
-## 🗺️ Install Destinations Options
+### 🗺️ Install Destinations Options
 ---
 - [Pkg Path](https://github.com/thedzy/macos_app_updater/wiki/Install-Destinations-Options#-pkg-installation-path---pkg-path)
 - [App Path](https://github.com/thedzy/macos_app_updater/wiki/Install-Destinations-Options#-pkg-installation-path---app-path)
 
 
-## 🚀 Extended Options
+### 🚀 Extended Options
 ---
 - [Allow Downgrade](https://github.com/thedzy/macos_app_updater/wiki/Extended-Options#-allow-downgrade---allow-downgrade)
 - [Reinstall](https://github.com/thedzy/macos_app_updater/wiki/Extended-Options#-reinstall---reinstall)
