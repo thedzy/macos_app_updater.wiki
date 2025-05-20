@@ -30,7 +30,7 @@
 - [Manual Version Control](https://github.com/thedzy/macos_app_updater/wiki/Manual-Version-Control)
 
 ### 📈 Advanced Options
-- [Custom User-Agent Strings](https://github.com/thedzy/macos_app_updater/wiki/AdvancedOptions)
+- [Custom User-Agent Strings](https://github.com/thedzy/macos_app_updater/wiki/AdvancedOptions#user-agent-setting-user_agent)
 
 ### 💡 Troubleshooting
 - [Common Errors and Solutions](https://github.com/thedzy/macos_app_updater/wiki/Troubleshooting#Common-errors)
