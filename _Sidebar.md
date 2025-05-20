@@ -7,11 +7,18 @@
 - [Installation](https://github.com/thedzy/macos_app_updater/wiki/Installation)
 - [Quick Start Guide](https://github.com/thedzy/macos_app_updater/wiki/Quick-Start-Guide)
 
+### 🏗️ Building binaries/applictions/pkgs
+---
+- [How to build a binary](https://github.com/thedzy/macos_app_updater/wiki/Build)
+- [How to build an application](https://github.com/thedzy/macos_app_updater/wiki/Build)
+- [How to build and installer](https://github.com/thedzy/macos_app_updater/wiki/Bui;ds)
+
+
 ### 🔧 Configuration Files
 ---
-- [Configuration File Format](https://github.com/thedzy/macos_app_updater/wiki/Configuration-File)
-- [Understanding Configuration Options](https://github.com/thedzy/macos_app_updater/wiki/Configuration-File)
-- [Example Configuration Files](https://github.com/thedzy/macos_app_updater/wiki/Configuration-File)
+- [Configuration File Format](https://github.com/thedzy/macos_app_updater/wiki/Configuration-File-Format#%EF%B8%8F-configuration-file-format)
+- [Understanding Configuration Options](https://github.com/thedzy/macos_app_updater/wiki/Configuration-File-Format#-understanding-configuration-options)
+- [Example Configuration Files](https://github.com/thedzy/macos_app_updater/wiki/Configuration-File-Format#-example-configuration-files)
 
 ### 🛠️ Usage
 ---
