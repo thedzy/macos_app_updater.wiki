@@ -6,51 +6,78 @@ Welcome to the macos_app_updater Wiki. This documentation is here to help you un
 ## 📌 Table of Contents
 
 ### 🚀 Getting Started
-- [Introduction](#introduction)
-- [Installation](#installation)
-- [Quick Start Guide](#quick-start-guide)
+---
+- [Introduction](https://github.com/thedzy/macos_app_updater/wiki/Introduction)
 
-### 🔧 Configuration
-- [Configuration File Format](#configuration-file-format)
-- [Understanding Configuration Options](#understanding-configuration-options)
-- [Example Configuration Files](#example-configuration-files)
+### 💡 Use Cases
+---
+- [Deploying](https://github.com/thedzy/macos_app_updater/wiki/Use-Case#-deploying)
+- [Updating](https://github.com/thedzy/macos_app_updater/wiki/Use-Case#-updating)
+- [Watcher](https://github.com/thedzy/macos_app_updater/wiki/Use-Case#-watching-for-changes)
 
-### 🌐 Usage
-- [Basic Usage](#basic-usage)
-- [Advanced Usage](#advanced-usage)
-- [Using Regex or Code to Find Links](#using-regex-or-code-to-find-links)
-- [Blocking Conditions (Apps/Files)](#blocking-conditions-appsfiles)
-- [Running Installed Applications](#running-installed-applications)
+### 🏗️ Building
+---
+- [How to build a binary](https://github.com/thedzy/macos_app_updater/wiki/Build#-building-a-standalone-binary)
+- [How to build an application](https://github.com/thedzy/macos_app_updater/wiki/Build#-building-a-macos-application)
+- [How to build and installer](https://github.com/thedzy/macos_app_updater/wiki/Build#-building-a-macos-pkg-installer)
 
-### 📦 Package Types Supported
-- [Supported Package Types](#supported-package-types)
-- [Automatic Package Detection](#automatic-package-detection)
-- [Package Installation Logic](#package-installation-logic)
 
-### 🔍 Version Detection
-- [Version Detection Explained](#version-detection-explained)
-- [Handling Complex Versions (Alpha/Beta/RC)](#handling-complex-versions-alphabeta)
-- [Manual Version Control](#manual-version-control)
+### 🔧 Configuration Files
+---
+- [Configuration File Format](https://github.com/thedzy/macos_app_updater/wiki/Configuration-File-Format#%EF%B8%8F-configuration-file-format)
+- [Understanding Configuration Options](https://github.com/thedzy/macos_app_updater/wiki/Configuration-File-Format#-understanding-configuration-options)
+- [Example Configuration Files](https://github.com/thedzy/macos_app_updater/wiki/Configuration-File-Format#-example-configuration-files)
 
-### 📈 Advanced Configuration
-- [Custom User-Agent Strings](#custom-user-agent-strings)
-- [Custom SSL Certificate Handling](#custom-ssl-certificate-handling)
-- [Advanced Logging Options](#advanced-logging-options)
-- [Custom Download Handlers (Regex/Code)](#custom-download-handlers-regexcode)
+### 🛠️ Usage
+---
+- [Basic Usage](https://github.com/thedzy/macos_app_updater/wiki/Basic-Usage#-url)
+- [Using Regex to Find Links](https://github.com/thedzy/macos_app_updater/wiki/Basic-Usage#-using-regex---regex)
+- [Using Code to Find Links] (https://github.com/thedzy/macos_app_updater/wiki/Basic-Usage#-using-code---code)
+
+### 📦 Install Type Options
+---
+- [Options](https://github.com/thedzy/macos_app_updater/wiki/Install-Type-Options#-type---type-type)
+- [Supported Package Types](https://github.com/thedzy/macos_app_updater/wiki/Install-Type-Options#-supported-package-typess)
+- [Automatic Package Detection](https://github.com/thedzy/macos_app_updater/wiki/Install-Type-Options#%EF%B8%8F-automatic-package-detection)
+
+
+## 🗺️ Install Destinations Options
+---
+- [Pkg Path](https://github.com/thedzy/macos_app_updater/wiki/Install-Destinations-Options#-pkg-installation-path---pkg-path)
+- [App Path](https://github.com/thedzy/macos_app_updater/wiki/Install-Destinations-Options#-pkg-installation-path---app-path)
+
+
+## 🚀 Extended Options
+---
+- [Allow Downgrade](https://github.com/thedzy/macos_app_updater/wiki/Extended-Options#-allow-downgrade---allow-downgrade)
+- [Reinstall](https://github.com/thedzy/macos_app_updater/wiki/Extended-Options#-reinstall---reinstall)
+- [Run After Installation](https://github.com/thedzy/macos_app_updater/wiki/Extended-Options#-run-after-installation---run)
+- [Blocking Applications](https://github.com/thedzy/macos_app_updater/wiki/Extended-Options#-blocking-applications--b---blocking-app)
+- [Blocking Files or Directories](https://github.com/thedzy/macos_app_updater/wiki/Extended-Options#-blocking-files-or-directories--b---blocking-file)
+- [Required Files or Directories](https://github.com/thedzy/macos_app_updater/wiki/Extended-Options#-required-files-or-directories--r---required-file)
+- [Case-Insensitive Blocking](https://github.com/thedzy/macos_app_updater/wiki/Extended-Options#-case-insensitive-blocking--i---blocking-case-insensitive)
+
+### 📈 Advanced Options
+---
+- [Custom User-Agent Strings](https://github.com/thedzy/macos_app_updater/wiki/Advanced-Options#-user-agent-setting-user_agent)
 
 ### 💡 Troubleshooting
-- [Common Errors and Solutions](#common-errors-and-solutions)
-- [Debugging Tips](#debugging-tips)
-- [FAQ](#faq)
+---
+- [Common Errors and Solutions](https://github.com/thedzy/macos_app_updater/wiki/Troubleshooting#common-errors)
+- [Debugging Tips](https://github.com/thedzy/macos_app_updater/wiki/Troubleshooting#-debugging-tips)
+- [FAQ](https://github.com/thedzy/macos_app_updater/wiki/Troubleshooting#-faqs)
 
 ### 📝 Changelog
-- [Version History](#version-history)
-- [Upcoming Features](#upcoming-features)
+---
+- [Version History](https://github.com/thedzy/macos_app_updater/wiki/Version-History)
+- [Upcoming Features](https://github.com/thedzy/macos_app_updater/wiki/Upcoming-Features)
 
 ### 👥 Contributing
-- [How to Contribute](#how-to-contribute)
-- [Code Style Guide](#code-style-guide)
-- [Reporting Issues](#reporting-issues)](https://github.com/thedzy/macos_app_updater/wiki/Use-Case#-deploying)
+---
+- [How to Contribute](https://github.com/thedzy/macos_app_updater/wiki/contributing)
+- [Code Style Guide](https://github.com/thedzy/macos_app_updater/wiki/style)
+- [Reporting Issues](https://github.com/thedzy/macos_app_updater/wiki/reporting)
+
 
 ---
 
