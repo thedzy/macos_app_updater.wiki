@@ -29,6 +29,12 @@
 - [Handling Complex Versions (Alpha/Beta/RC)](https://github.com/thedzy/macos_app_updater/wiki/Handling-Complex-Versions)
 - [Manual Version Control](https://github.com/thedzy/macos_app_updater/wiki/Manual-Version-Control)
 
+## 🗺️ Install Destinations Options
+
+- [Pkg Path](https://github.com/thedzy/macos_app_updater/wiki/Install-Destinations-Options#-pkg-installation-path---pkg-path)
+- [App Path](https://github.com/thedzy/macos_app_updater/wiki/Install-Destinations-Options#-pkg-installation-path---app-path)
+
+
 ## 🚀 Extended Options
 
 - [Allow Downgrade](https://github.com/thedzy/macos_app_updater/wiki/Extended-Options#-allow-downgrade---allow-downgrade)
