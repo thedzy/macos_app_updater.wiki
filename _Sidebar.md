@@ -45,6 +45,6 @@
 - [Upcoming Features](#upcoming-features)
 
 ### 👥 Contributing
-- [How to Contribute](#how-to-contribute)
+- [How to Contribute](https://github.com/thedzy/macos_app_updater/wiki/Contributing)
 - [Code Style Guide](#code-style-guide)
-- [Reporting Issues](#reporting-issues)
+- [Reporting Issues](https://github.com/thedzy/macos_app_updater/wiki/Reporting)
