@@ -7,15 +7,17 @@
 - [Installation](https://github.com/thedzy/macos_app_updater/wiki/Installation)
 - [Quick Start Guide](https://github.com/thedzy/macos_app_updater/wiki/Quick-Start-Guide)
 
-### 🔧 Configuration
-- [Configuration File Format](https://github.com/thedzy/macos_app_updater/wiki/Configuration-File-Format)
-- [Understanding Configuration Options](https://github.com/thedzy/macos_app_updater/wiki/Understanding-Configuration-Options)
-- [Example Configuration Files](https://github.com/thedzy/macos_app_updater/wiki/Example-Configuration-Files)
+### 🔧 Configuration Files
+---
+- [Configuration File Format](https://github.com/thedzy/macos_app_updater/wiki/Configuration-File)
+- [Understanding Configuration Options](https://github.com/thedzy/macos_app_updater/wiki/Configuration-File)
+- [Example Configuration Files](https://github.com/thedzy/macos_app_updater/wiki/Configuration-File)
 
 ### 🛠️ Usage
 ---
-- [Basic Usage](https://github.com/thedzy/macos_app_updater/wiki/Basic-Usage)
-- [Using Regex or Code to Find Links](https://github.com/thedzy/macos_app_updater/wiki/Basic-Usage)
+- [Basic Usage](https://github.com/thedzy/macos_app_updater/wiki/Basic-Usage#-url)
+- [Using Regex to Find Links](https://github.com/thedzy/macos_app_updater/wiki/Basic-Usage#-using-regex---regex)
+- [Using Code to Find Links] (https://github.com/thedzy/macos_app_updater/wiki/Basic-Usage#-using-code---code)
 
 ### 📦 Install Type Options
 ---
