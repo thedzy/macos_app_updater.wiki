@@ -3,15 +3,22 @@
 ## 📌 Table of Contents
 
 ### 🚀 Getting Started
+---
 - [Introduction](https://github.com/thedzy/macos_app_updater/wiki/Introduction)
 - [Installation](https://github.com/thedzy/macos_app_updater/wiki/Installation)
 - [Quick Start Guide](https://github.com/thedzy/macos_app_updater/wiki/Quick-Start-Guide)
 
-### 🏗️ Building binaries/applictions/pkgs
+### 💡 Use Cases
 ---
-- [How to build a binary](https://github.com/thedzy/macos_app_updater/wiki/Build)
-- [How to build an application](https://github.com/thedzy/macos_app_updater/wiki/Build)
-- [How to build and installer](https://github.com/thedzy/macos_app_updater/wiki/Bui;ds)
+- [Deploying](https://github.com/thedzy/macos_app_updater/wiki/Use-Case)
+- [Updating](https://github.com/thedzy/macos_app_updater/wiki/Use-Case)
+- [Watcher](https://github.com/thedzy/macos_app_updater/wiki/Use-Case)
+
+### 🏗️ Building
+---
+- [How to build a binary](https://github.com/thedzy/macos_app_updater/wiki/Build#-building-a-standalone-binary)
+- [How to build an application](https://github.com/thedzy/macos_app_updater/wiki/Build#-building-a-macos-application)
+- [How to build and installer](https://github.com/thedzy/macos_app_updater/wiki/Build#-building-a-macos-pkg-installer)
 
 
 ### 🔧 Configuration Files
