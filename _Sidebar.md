@@ -32,7 +32,7 @@
 ## 🚀 Extended Options
 
 - [Allow Downgrade](https://github.com/thedzy/macos_app_updater/wiki/Extended-Options#allow-downgrade)
-- [Reinstall](https://github.com/thedzy/macos_app_updater/wiki/Extended-Options#reinstall)
+- [Reinstall](https://github.com/thedzy/macos_app_updater/wiki/Extended-Options#-reinstall---reinstall)
 - [Run After Installation](https://github.com/thedzy/macos_app_updater/wiki/Extended-Options#run-after-installation)
 - [Blocking Applications](https://github.com/thedzy/macos_app_updater/wiki/Extended-Options#blocking-applications)
 - [Blocking Files or Directories](https://github.com/thedzy/macos_app_updater/wiki/Extended-Options#blocking-files-or-directories)
