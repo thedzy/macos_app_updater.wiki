@@ -25,12 +25,6 @@
 - [Supported Package Types](https://github.com/thedzy/macos_app_updater/wiki/Install-Type-Options#-supported-package-typess)
 - [Automatic Package Detection](https://github.com/thedzy/macos_app_updater/wiki/Install-Type-Options#%EF%B8%8F-automatic-package-detection)
 
-## 🗺️ Install Destinations Options
----
-- [Pkg Path](https://github.com/thedzy/macos_app_updater/wiki/Install-Destinations-Options#-pkg-installation-path---pkg-path)
-- [App Path](https://github.com/thedzy/macos_app_updater/wiki/Install-Destinations-Options#-pkg-installation-path---app-path)
-
-
 
 ## 🗺️ Install Destinations Options
 ---
