@@ -1,7 +1,6 @@
 ---
 
-## 🔖 Back to Wiki Home
-[Home](https://github.com/thedzy/macos_app_updater/wiki)
+## [🔖 Back to Wiki Home](https://github.com/thedzy/macos_app_updater/wiki)
 
 ---
 
