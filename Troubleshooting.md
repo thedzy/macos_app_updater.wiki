@@ -2,6 +2,9 @@
 1. My download is no being detected as DMG (or pkg, etc)
 - For some downloads there is no file extension and magic number somtimes overlaps file types
 - Consider using the option to specify the file type
+2. I am getting a 403 but the page loads fine or curl works fine
+- Try different user agents, some websites treat different browser different
+- Example `curl/7.79.1` can act different than `Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)` and visa-versa 
 
 
 # 🐞 Debugging Tips
