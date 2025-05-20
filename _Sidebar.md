@@ -36,9 +36,9 @@
 - [Custom Download Handlers (Regex/Code)](https://github.com/thedzy/macos_app_updater/wiki/Custom-Download-Handlers)
 
 ### 💡 Troubleshooting
-- [Common Errors and Solutions](https://github.com/thedzy/macos_app_updater/wiki/Common-Errors-and-Solutions)
-- [Debugging Tips](https://github.com/thedzy/macos_app_updater/wiki/Debugging-Tips)
-- [FAQ](https://github.com/thedzy/macos_app_updater/wiki/FAQ)
+- [Common Errors and Solutions](https://github.com/thedzy/macos_app_updater/wiki/Troubleshooting#Errors)
+- [Debugging Tips](https://github.com/thedzy/macos_app_updater/wiki/Troubleshooting#Debuging)
+- [FAQ](https://github.com/thedzy/macos_app_updater/wiki/Troubleshooting#FAQ)
 
 ### 📝 Changelog
 - [Version History](https://github.com/thedzy/macos_app_updater/wiki/Version-History)
