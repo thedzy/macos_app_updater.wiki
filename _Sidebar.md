@@ -12,12 +12,10 @@
 - [Understanding Configuration Options](https://github.com/thedzy/macos_app_updater/wiki/Understanding-Configuration-Options)
 - [Example Configuration Files](https://github.com/thedzy/macos_app_updater/wiki/Example-Configuration-Files)
 
-### 🌐 Usage
+### 🛠️ Usage
+---
 - [Basic Usage](https://github.com/thedzy/macos_app_updater/wiki/Basic-Usage)
-- [Advanced Usage](https://github.com/thedzy/macos_app_updater/wiki/Advanced-Usage)
-- [Using Regex or Code to Find Links](https://github.com/thedzy/macos_app_updater/wiki/Using-Regex-or-Code-to-Find-Links)
-- [Blocking Conditions (Apps/Files)](https://github.com/thedzy/macos_app_updater/wiki/Blocking-Conditions)
-- [Running Installed Applications](https://github.com/thedzy/macos_app_updater/wiki/Running-Installed-Applications)
+- [Using Regex or Code to Find Links](https://github.com/thedzy/macos_app_updater/wiki/Basic-Usage)
 
 ### 📦 Install Type Options
 ---
