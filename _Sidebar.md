@@ -5,8 +5,6 @@
 ### 🚀 Getting Started
 ---
 - [Introduction](https://github.com/thedzy/macos_app_updater/wiki/Introduction)
-- [Installation](https://github.com/thedzy/macos_app_updater/wiki/Installation)
-- [Quick Start Guide](https://github.com/thedzy/macos_app_updater/wiki/Quick-Start-Guide)
 
 ### 💡 Use Cases
 ---
