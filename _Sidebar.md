@@ -1,4 +1,4 @@
-# 🔖 [Home] (https://github.com/thedzy/macos_app_updater/wiki)
+# 🔖 [Home](https://github.com/thedzy/macos_app_updater/wiki)
 
 ## 📌 Table of Contents
 
@@ -43,9 +43,9 @@
 - [Custom User-Agent Strings](https://github.com/thedzy/macos_app_updater/wiki/Advanced-Options#-user-agent-setting-user_agent)
 
 ### 💡 Troubleshooting
-- [Common Errors and Solutions](https://github.com/thedzy/macos_app_updater/wiki/Troubleshooting#Common-errors)
-- [Debugging Tips](https://github.com/thedzy/macos_app_updater/wiki/Troubleshooting#Debuging-tips)
-- [FAQ](https://github.com/thedzy/macos_app_updater/wiki/Troubleshooting#Faqs)
+- [Common Errors and Solutions](https://github.com/thedzy/macos_app_updater/wiki/Troubleshooting#common-errors)
+- [Debugging Tips](https://github.com/thedzy/macos_app_updater/wiki/Troubleshooting#-debugging-tips)
+- [FAQ](https://github.com/thedzy/macos_app_updater/wiki/Troubleshooting#-faqs)
 
 ### 📝 Changelog
 - [Version History](https://github.com/thedzy/macos_app_updater/wiki/Version-History)
