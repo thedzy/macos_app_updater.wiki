@@ -1,4 +1,4 @@
-# 🌐 [Go to User Agent Setting](#user-agent-setting-user_agent) (`user_agent`)
+# 🌐 User Agent Setting (`user_agent`)
 
 ## 📌 What is a User Agent?
 A **User Agent (UA)** is a string of text sent to a web server that identifies the client making the request (in this case, your script). This string tells the server details about your browser, operating system, and device.
