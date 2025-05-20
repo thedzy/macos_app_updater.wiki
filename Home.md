@@ -3,7 +3,6 @@
 Welcome to the macos_app_updater Wiki. This documentation is here to help you understand, configure, and use the `install_from_web.py` script to manage macOS applications directly from the web. This page serves as an overview of the available guides, with detailed explanations in each section.
 
 ---
-
 ## 📌 Table of Contents
 
 ### 🚀 Getting Started
@@ -51,7 +50,7 @@ Welcome to the macos_app_updater Wiki. This documentation is here to help you un
 ### 👥 Contributing
 - [How to Contribute](#how-to-contribute)
 - [Code Style Guide](#code-style-guide)
-- [Reporting Issues](#reporting-issues)
+- [Reporting Issues](#reporting-issues)](https://github.com/thedzy/macos_app_updater/wiki/Use-Case#-deploying)
 
 ---
 
