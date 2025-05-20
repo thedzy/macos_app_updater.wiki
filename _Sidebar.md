@@ -29,6 +29,16 @@
 - [Handling Complex Versions (Alpha/Beta/RC)](https://github.com/thedzy/macos_app_updater/wiki/Handling-Complex-Versions)
 - [Manual Version Control](https://github.com/thedzy/macos_app_updater/wiki/Manual-Version-Control)
 
+## 🚀 Extended Options
+
+- [Allow Downgrade](https://github.com/thedzy/macos_app_updater/wiki/Extended-Options#allow-downgrade)
+- [Reinstall](https://github.com/thedzy/macos_app_updater/wiki/Extended-Options#reinstall)
+- [Run After Installation](https://github.com/thedzy/macos_app_updater/wiki/Extended-Options#run-after-installation)
+- [Blocking Applications](https://github.com/thedzy/macos_app_updater/wiki/Extended-Options#blocking-applications)
+- [Blocking Files or Directories](https://github.com/thedzy/macos_app_updater/wiki/Extended-Options#blocking-files-or-directories)
+- [Required Files or Directories](https://github.com/thedzy/macos_app_updater/wiki/Extended-Options#required-files-or-directories)
+- [Case-Insensitive Blocking](https://github.com/thedzy/macos_app_updater/wiki/Extended-Options#case-insensitive-blocking)
+
 ### 📈 Advanced Options
 - [Custom User-Agent Strings](https://github.com/thedzy/macos_app_updater/wiki/Advanced-Options#user-agent-setting-user_agent)
 
