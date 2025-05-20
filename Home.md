@@ -94,4 +94,4 @@
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/macos_app_updater.git
+   git clone https://github.com/thedzy/macos_app_updater.git
