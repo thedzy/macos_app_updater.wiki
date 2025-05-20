@@ -3,46 +3,46 @@
 ## 📌 Table of Contents
 
 ### 🚀 Getting Started
-- [Introduction](#introduction)
-- [Installation](#installation)
-- [Quick Start Guide](/quick-start-guide)
+- [Introduction](https://github.com/thedzy/macos_app_updater/wiki/Introduction)
+- [Installation](https://github.com/thedzy/macos_app_updater/wiki/Installation)
+- [Quick Start Guide](https://github.com/thedzy/macos_app_updater/wiki/Quick-Start-Guide)
 
 ### 🔧 Configuration
-- [Configuration File Format](#configuration-file-format)
-- [Understanding Configuration Options](#understanding-configuration-options)
-- [Example Configuration Files](#example-configuration-files)
+- [Configuration File Format](https://github.com/thedzy/macos_app_updater/wiki/Configuration-File-Format)
+- [Understanding Configuration Options](https://github.com/thedzy/macos_app_updater/wiki/Understanding-Configuration-Options)
+- [Example Configuration Files](https://github.com/thedzy/macos_app_updater/wiki/Example-Configuration-Files)
 
 ### 🌐 Usage
-- [Basic Usage](#basic-usage)
-- [Advanced Usage](#advanced-usage)
-- [Using Regex or Code to Find Links](#using-regex-or-code-to-find-links)
-- [Blocking Conditions (Apps/Files)](#blocking-conditions-appsfiles)
-- [Running Installed Applications](#running-installed-applications)
+- [Basic Usage](https://github.com/thedzy/macos_app_updater/wiki/Basic-Usage)
+- [Advanced Usage](https://github.com/thedzy/macos_app_updater/wiki/Advanced-Usage)
+- [Using Regex or Code to Find Links](https://github.com/thedzy/macos_app_updater/wiki/Using-Regex-or-Code-to-Find-Links)
+- [Blocking Conditions (Apps/Files)](https://github.com/thedzy/macos_app_updater/wiki/Blocking-Conditions)
+- [Running Installed Applications](https://github.com/thedzy/macos_app_updater/wiki/Running-Installed-Applications)
 
 ### 📦 Package Types Supported
-- [Supported Package Types](#supported-package-types)
-- [Automatic Package Detection](#automatic-package-detection)
-- [Package Installation Logic](#package-installation-logic)
+- [Supported Package Types](https://github.com/thedzy/macos_app_updater/wiki/Supported-Package-Types)
+- [Automatic Package Detection](https://github.com/thedzy/macos_app_updater/wiki/Automatic-Package-Detection)
+- [Package Installation Logic](https://github.com/thedzy/macos_app_updater/wiki/Package-Installation-Logic)
 
 ### 🔍 Version Detection
-- [Version Detection Explained](#version-detection-explained)
-- [Handling Complex Versions (Alpha/Beta/RC)](#handling-complex-versions-alphabeta)
-- [Manual Version Control](#manual-version-control)
+- [Version Detection Explained](https://github.com/thedzy/macos_app_updater/wiki/Version-Detection-Explained)
+- [Handling Complex Versions (Alpha/Beta/RC)](https://github.com/thedzy/macos_app_updater/wiki/Handling-Complex-Versions)
+- [Manual Version Control](https://github.com/thedzy/macos_app_updater/wiki/Manual-Version-Control)
 
 ### 📈 Advanced Configuration
-- [Custom User-Agent Strings](#custom-user-agent-strings)
-- [Custom SSL Certificate Handling](#custom-ssl-certificate-handling)
-- [Advanced Logging Options](#advanced-logging-options)
-- [Custom Download Handlers (Regex/Code)](#custom-download-handlers-regexcode)
+- [Custom User-Agent Strings](https://github.com/thedzy/macos_app_updater/wiki/Custom-User-Agent-Strings)
+- [Custom SSL Certificate Handling](https://github.com/thedzy/macos_app_updater/wiki/Custom-SSL-Certificate-Handling)
+- [Advanced Logging Options](https://github.com/thedzy/macos_app_updater/wiki/Advanced-Logging-Options)
+- [Custom Download Handlers (Regex/Code)](https://github.com/thedzy/macos_app_updater/wiki/Custom-Download-Handlers)
 
 ### 💡 Troubleshooting
-- [Common Errors and Solutions](#common-errors-and-solutions)
-- [Debugging Tips](#debugging-tips)
-- [FAQ](#faq)
+- [Common Errors and Solutions](https://github.com/thedzy/macos_app_updater/wiki/Common-Errors-and-Solutions)
+- [Debugging Tips](https://github.com/thedzy/macos_app_updater/wiki/Debugging-Tips)
+- [FAQ](https://github.com/thedzy/macos_app_updater/wiki/FAQ)
 
 ### 📝 Changelog
-- [Version History](#version-history)
-- [Upcoming Features](#upcoming-features)
+- [Version History](https://github.com/thedzy/macos_app_updater/wiki/Version-History)
+- [Upcoming Features](https://github.com/thedzy/macos_app_updater/wiki/Upcoming-Features)
 
 ### 👥 Contributing
 - [How to Contribute](https://github.com/thedzy/macos_app_updater/wiki/contributing)
