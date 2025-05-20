@@ -5,7 +5,7 @@
 ### 🚀 Getting Started
 - [Introduction](#introduction)
 - [Installation](#installation)
-- [Quick Start Guide](#quick-start-guide)
+- [Quick Start Guide](/quick-start-guide)
 
 ### 🔧 Configuration
 - [Configuration File Format](#configuration-file-format)
