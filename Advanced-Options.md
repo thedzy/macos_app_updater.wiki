@@ -1,6 +1,6 @@
-# 🌐 User Agent Setting (`user_agent`)
+## 🌐 User Agent Setting (`user_agent`)
 
-## 📌 What is a User Agent?
+### 📌 What is a User Agent?
 A **User Agent (UA)** is a string of text sent to a web server that identifies the client making the request (in this case, your script). This string tells the server details about your browser, operating system, and device.
 
 ### 📌 Why Use a Custom User Agent?
@@ -8,7 +8,7 @@ A **User Agent (UA)** is a string of text sent to a web server that identifies t
 - **Emulate Different Browsers:** You can mimic different browsers (like Chrome, Firefox, or Safari).
 - **Access Platform-Specific Downloads:** Some websites serve different files depending on the User Agent (e.g., macOS vs. Windows).
 
-## 📌 How to Set a Custom User Agent
+### 📌 How to Set a Custom User Agent
 You can set the User Agent in the script using the `--user-agent` option. If not set, a default value (typically a standard Chrome User Agent) is used.
 
 ### Example:
